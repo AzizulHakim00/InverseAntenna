@@ -1,0 +1,7 @@
+phase,new_geometries,b1_preserved,b2_improved,cross_band_damage,joint_success,best_s11_3p7_db,evidence
+1B,0,1,,,0,-0.272,baseline
+2,12,,0,0,0,-0.277,final terminal log
+3A,24,3,0,0,0,-0.421,slot_summary.json
+3B,20,8,9,7,0,-7.241,phase3b_parent/refinement_summary.json
+3C,40,6,28,25,0,-7.457,fine_summary.json
+3B+3C,60,14,37,32,0,-7.457,derived from completed summaries

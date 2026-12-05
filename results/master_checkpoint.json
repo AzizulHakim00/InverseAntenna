@@ -1,0 +1,28 @@
+{
+  "last_supplied_date": "2026-12-03",
+  "run": "master_v1",
+  "stage": "feed",
+  "self_test": "passed; no solver executed",
+  "completed_reference_cases": 1,
+  "planned_reference_cases": 3,
+  "new_feed_cases_completed": 0,
+  "planned_new_feed_cases": 15,
+  "completed_case": "case_0000",
+  "replay_max_metric_error_db": 0,
+  "interrupted_case": "case_0001",
+  "error": "CST preconditioner allocation: not enough memory; port mode broadband calculation and adaptive port meshing failed",
+  "ram_total_gib": 23.69,
+  "ram_free_gib": 1.4,
+  "virtual_total_gib": 46.71,
+  "virtual_free_gib": 2.87,
+  "checkpoint_location": "master_runs/master_v1",
+  "resume_args": [
+    "--run",
+    "master_v1",
+    "--until",
+    "feed",
+    "--max-solves",
+    "3"
+  ],
+  "note": "Derived from user terminal log, not a runnable checkpoint. Original case files remain on local Windows machine."
+}

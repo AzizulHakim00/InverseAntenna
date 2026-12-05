@@ -1,0 +1,5 @@
+# Basic portable dependencies; CST's licensed Python API is installed locally.
+numpy
+matplotlib
+# PyTorch is required by the later neural stages. Install a compatible build
+# separately after physical feasibility; use the existing CST environment.

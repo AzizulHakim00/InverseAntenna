@@ -1,0 +1,24 @@
+# Local simulation and training artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.cst
+*.cst~
+*.bak
+*.zip
+*.pt
+*.pth
+*.pkl
+*.npz
+*.log
+master_runs/
+01_baseline/
+07_experiments/
+09_results/
+checkpoints/
+logs/
+.vscode/
+.idea/
