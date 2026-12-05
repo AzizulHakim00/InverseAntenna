@@ -1,0 +1,7 @@
+# Case-by-case experimental data
+
+`all_modified_cases.csv` covers all 96 new cases: 12 single-pixel edits, 24 structured masks, 20 coarse parametric slots and 40 fine parametric slots. Reference replays and baseline are excluded. Geometry descriptor is row/column (phase 2), mask name (3A), or depth/width/center-x in mm (3B/3C). Values are rounded to 3 decimals; use the original flags, not rounded values, for threshold decisions. Phase 2 B1 preservation for cases 02–12 is inferred from reported -10 dB intervals; case 01 uses original partial CSV. Phase 2 unavailable worst-band values are blank. The terminal log reports zero significant B2 improvements and zero tradeoffs for all 12 cases.
+
+The full_precision directory contains byte-for-byte original results tables extracted from the Phase 3A and final Phase 3C archives (the latter includes complete 3B parent results). These tables include reference replays where originally present and all available precision, including parameter values and flags.
+
+The separate FuzzySpec_Research_Evidence.zip supplement contains the supplied full-precision spectra, geometry descriptions, result summaries and plots for the completed 3A/3B/3C experiments. It is delivered separately, not committed here. The original local CST binaries and master run checkpoints remain essential for recovery. Do not confuse this repository with a complete backup of the Windows workspace.
